@@ -31,8 +31,9 @@ spec:
               cpu: 500m
               memory: 256Mi
           volumeMounts:
-            - name: tmp
-              mountPath: /tmp
+            - name: ebsvolume
+              mountPath: /tmp/volumes/
       volumes:
-        - name: tmp
-          emptyDir: {}
+        - name: ebsvolume
+          persistentVolumeClaim:
+            claimName: pvc1
