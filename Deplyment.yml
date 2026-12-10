@@ -4,7 +4,7 @@ kind: Deployment
 metadata:
   name: deployment
 spec:
-  replicas: 3
+  replicas: 5
   selector:
     matchLabels:
       type: cycle            # must match the template labels
@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: cyclecontainer
-          image: kothagattuabhilash/projects:carstore   # replace with your image
+          image: kothagattuabhilash/projects:car   # replace with your image
           ports:
             - containerPort: 80
           resources:
