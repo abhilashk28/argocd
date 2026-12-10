@@ -1,0 +1,14 @@
+---
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: pv2
+spec:
+  accessModes:
+    - ReadWriteOnce
+  awsElasticBlockStore:
+    volumeID: vol-0cdde87460e91430a
+    fsType: ext4
+  capacity:
+    storage: 5Gi
+  persistentVolumeReclaimPolicy: Recycle
