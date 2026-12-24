@@ -7,7 +7,7 @@ spec:
   replicas: 1
   selector:
     matchLabels:
-      type: cycle            # must match the template labels
+      type: cycle            
   strategy:
     type: RollingUpdate
     rollingUpdate:
